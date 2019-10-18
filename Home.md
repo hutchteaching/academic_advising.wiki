@@ -12,3 +12,7 @@ elif you are taking 491 or 492 and have not submitted a major evaluation:
 else:
    nope, although you are welcome to reach out to me if you have advising questions
 ```
+
+## If action is required
+### Making a plan
+Email me and we can schedule a time to meet for 30 minutes to draft a plan for what courses you will need to take when. I encourage you to come up with a draft plan before the meeting that we can vet, but you do you need to. At the end of this meeting, I will send you an email containing the plan with subject heading "XY Academic Advising MM/DD/YYYY" where "XY" is replaced by your initials and "MM/DD/YYYY" is replaced by the date of our meeting.
