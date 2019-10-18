@@ -3,7 +3,7 @@ _Below you will find instructions for Brian Hutchinson's academic advisees._
 ## Is action required?
 
 ```
-if we have not agreed upon a course plan (what courses you'll take, how many quarters, etc.) for you:
+if we have not agreed upon a course plan (what courses you'll take, how many quarters, etc.):
    yes, we need to make or confirm a course plan (see below)
 elif you need to register for 491:
    yes, we need to get you a registration override (see below)
