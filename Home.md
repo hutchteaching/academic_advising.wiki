@@ -16,3 +16,5 @@ else:
 ## If action is required
 ### Making a plan
 Email me and we can schedule a time to meet for 30 minutes to draft a plan for what courses you will need to take when. I encourage you to come up with a draft plan before the meeting that we can vet, but you do you need to. At the end of this meeting, I will send you an email containing the plan with subject heading "XY Academic Advising MM/DD/YYYY" where "XY" is replaced by your initials and "MM/DD/YYYY" is replaced by the date of our meeting.
+### Registering for 491
+A few weeks before you need to register for 491, please reply to the plan email (see above) to request an override. In your reply, please mention any changes between the plan we made and the courses you ended up taking. Assuming you are still on track, I will initiate the process to get you the registration override for 491.
