@@ -8,7 +8,7 @@ if we have not agreed upon a course plan (what courses you'll take, how many qua
 elif you need to register for 491:
    yes, we need to get you a registration override (see below)
 elif you are taking 491 or 492 and have not submitted a major evaluation:
-   yes, we need to submit your major evaluation ([see below](https://github.com/hutchteaching/academic_advising/wiki#submitting-your-major-evaluation))
+   yes, we need to submit your major evaluation (see below)
 else:
    nope, although you are welcome to reach out to me if you have advising questions
 ```
