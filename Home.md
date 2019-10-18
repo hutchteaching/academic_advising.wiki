@@ -24,7 +24,7 @@ In order to graduate, we need to submit a major evaluation during your third-to-
 2. Click "Look Ahead" on the left and enter all classes that you _plan to take_ but you have neither taken nor registered for.
 3. Go back to "Worksheets" (on the left), make sure "Include in-progress classes" and "Include preregistered classes" are checked, and then hit "Process New."
 4. Make sure that neither "Degree in Bachelor of Science" nor "Major in Computer Science, BS" have an empty, red check box beside them (indicating that your requirements will not be met). If not, go to step 5.
-  4a-i. If your missing requirements are due to not taking enough classes to satisfy all degree requirements, add any additional classes needed in the "Look Ahead" page and repeat steps 3 and 4.
-  4b-ii. If your missing requirements are due to transfer credits not counting, waived courses, etc., email me to schedule a 15 minute meeting to resolve these missing requirements and file your major evaluation.
+  - 4a-i. If your missing requirements are due to not taking enough classes to satisfy all degree requirements, add any additional classes needed in the "Look Ahead" page and repeat steps 3 and 4.
+  - 4b-ii. If your missing requirements are due to transfer credits not counting, waived courses, etc., email me to schedule a 15 minute meeting to resolve these missing requirements and file your major evaluation.
 5. If no issues arise in step 4, email me to request that I sign and file your major evaluation.
 6. I will email you to let you know once your major evaluation is complete, please follow up each week that goes by without receiving confirmation that your major evaluation form has been submitted.
