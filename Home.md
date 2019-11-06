@@ -26,3 +26,5 @@ In order to graduate, we need to submit a major evaluation during your third-to-
    3. Make sure "Include in-progress classes" and "Include preregistered classes" are checked, and then hit "Process New."
 2. If there is not an empty, red check box beside "Major in Computer Science, BS," send me an email with the list of classes you entered in step 1b. I will sign and submit your major evaluation when I get a chance. _I will email you to let you know once your major evaluation is complete, please follow up each week that goes by without receiving confirmation that your major evaluation form has been submitted._
 3. If "Major in Computer Science, BS" still has an empty, red check box beside it after entering your look ahead classes, email me to schedule a 15 minute meeting to resolve these missing requirements and file your major evaluation.
+
+_Note: you will almost certainly have an empty, red checkbox by "Degree Application Status" and "Writing Proficiency" - this is fine. They will be resolved when you apply to graduate and complete 491+492+493, respectively._
