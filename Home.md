@@ -7,7 +7,7 @@ if we have not agreed upon a course plan (what courses you'll take, how many qua
    yes, we need to make or confirm a course plan (see below)
 elif you need to register for 491 in the next few months:
    yes, we need to get you a registration override (see below)
-elif you are taking 491 or 492 and have not submitted a major evaluation:
+elif you are taking 491 or 492 and we have not submitted a major evaluation:
    yes, we need to submit your major evaluation (see below)
 else:
    nope, although you are welcome to reach out to me if you have advising questions
@@ -22,9 +22,9 @@ In the months before you need to register for 491, please reply to the plan emai
 In order to graduate, we need to submit a major evaluation during your third-to-last or second-to-last quarter. Here is what you need to do
 1. Make sure your plan will satisfy all requirements.
    1. Log into Degree Works
-   2. Click "Look Ahead" on the left and enter all classes that you _plan to take_ but you have neither taken nor registered for.
-   3. Make sure "Include in-progress classes" and "Include preregistered classes" are checked, and then hit "Process New."
-2. If there is not an empty, red check box beside "Major in Computer Science, BS," send me an email with the list of classes you entered in step 1b. I will sign and submit your major evaluation directly via Degree Works when I get a chance. **I will email you to let you know once your major evaluation is complete, please follow up each week that goes by without receiving confirmation that your major evaluation form has been submitted.**
-3. If "Major in Computer Science, BS" still has an empty, red check box beside it after entering your look ahead classes, you can either email me or claim a time via [calendly](https://calendly.com/brian-hutchinson-wwu/advising) to figure out these missing requirements and file your major evaluation.
+   2. Run a "What-If" analysis and enter all classes that you _plan to take_ but you have neither taken nor registered for.
+   3. Hit "Process."
+2. If there are no missing requirements beyond "Degree Application Status" send me an email with the list of classes you entered in step 1b. I will sign and submit your major evaluation directly via Degree Works when I get a chance. **I will email you to let you know once your major evaluation is complete, please follow up each week that goes by without receiving confirmation that your major evaluation form has been submitted.**
+3. If there are other missing requirements, you can either email me or claim a time via [calendly](https://calendly.com/brian-hutchinson-wwu/advising) to figure out these missing requirements and file your major evaluation. Note that the upper division credits is often erroneously marked as incomplete; if you go to the upper division credit section, and see "Credits applied: X" where X>=60, you should be okay.
 
-_Note: you will almost certainly have an empty, red checkbox by "Degree Application Status" and "Writing Proficiency." The former will be taken care of when you apply to graduate with the registrar. The latter will be satisfied if you are entirely under either the new or old senior project format, but may not be if you were admitted under the old catalog. If unsure, please schedule a meeting with me to confirm. WP are a university requirement that I cannot waive._
+_Note: If unsure about anything, please feel free to schedule a meeting with me to confirm._
